@@ -2,7 +2,7 @@
 
 # İhsan Yamak
 
-**Automation & Industrial Software Engineer**
+**Automation & Industrial Software Engineer**<br />
 *Bridging PLC/SCADA Field Automation with Modern C# / .NET & Avalonia UI Desktop Systems*
 
 Ankara, Turkey · 5+ Years Experience (OT & IT)
