@@ -52,7 +52,7 @@ flowchart LR
     subgraph Field["Field & Automation Layer (OT)"]
         PLC["Siemens S7 / Schneider Modicon PLCs"]
         SCADA["WinCC / Citect SCADA & HMI"]
-        SCALE["Industrial Scales & Loadcells"]
+        FIELD_DEV["Field Devices & Process Instrumentation"]
     end
 
     subgraph Proto["Industrial Protocols"]
@@ -60,7 +60,7 @@ flowchart LR
     end
 
     subgraph App["Custom .NET Industrial Software Layer (IT)"]
-        ACQ["PLC & Scale Acquisition Service (.NET / C#)"]
+        ACQ["Industrial Data Acquisition Service (.NET / C#)"]
         RULE["Rule Engine, Dosing & OEE Analytics"]
         DB["MS SQL Server (Production & Telemetry DB)"]
         UI["Avalonia UI Desktop App (Live Charts & Control)"]
@@ -69,7 +69,7 @@ flowchart LR
 
     PLC --> BUS
     SCADA --> BUS
-    SCALE --> BUS
+    FIELD_DEV --> BUS
     BUS --> ACQ
     ACQ --> RULE
     RULE --> DB
@@ -87,7 +87,6 @@ flowchart LR
 ![.NET](https://img.shields.io/badge/.NET-512BD4?style=flat-square&logo=dotnet&logoColor=white)
 ![Avalonia UI](https://img.shields.io/badge/Avalonia_UI-8B44AC?style=flat-square&logo=avaloniaui&logoColor=white)
 ![MS SQL Server](https://img.shields.io/badge/MS_SQL_Server-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
 ![ReactiveUI](https://img.shields.io/badge/MVVM_%2F_ReactiveUI-334155?style=flat-square)
 ![REST API](https://img.shields.io/badge/API_Development-0F766E?style=flat-square)
 
@@ -98,7 +97,7 @@ flowchart LR
 | **IEC Languages & Standards** | Structured Text (ST), Ladder Diagram (LD), IEC 61499 (EcoStruxure Automation Expert) |
 | **SCADA & HMI** | Siemens WinCC Professional, Citect SCADA / Plant SCADA, Vijeo Designer |
 | **Protocols & Fieldbus** | Profinet, Modbus TCP/RTU, Ethernet/IP, CANopen, AS-Interface, Remote I/O |
-| **Electrical & Commissioning** | EPLAN Electric P8, MCC Panels, AC/Servo Drives, Loadcell & Scale Calibration, PID Tuning |
+| **Electrical & Commissioning** | EPLAN Electric P8, MCC Panels, AC/Servo Drives, Field Instrumentation & Weighing Calibration, PID Tuning |
 
 ---
 
