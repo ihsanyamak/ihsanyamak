@@ -5,7 +5,7 @@
 **Automation & Industrial Software Engineer**<br />
 *Bridging PLC/SCADA Field Automation with Modern C# / .NET & Avalonia UI Desktop Systems*
 
-Ankara, Turkey · 5+ Years Experience (OT & IT)
+Ankara, Turkey · 5+ Years Experience (Automation & Industrial Software)
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-ihsanyamak.github.io-0EA5E9?style=for-the-badge&logo=githubpages&logoColor=white)](https://ihsanyamak.github.io)
 [![Kariyer.net CV](https://img.shields.io/badge/Resume-Kariyer.net-7C3AED?style=for-the-badge&logo=readthedocs&logoColor=white)](https://www.kariyer.net/ozgecmis/iy6zu9s4aq)
@@ -24,8 +24,8 @@ Ankara, Turkey · 5+ Years Experience (OT & IT)
 
 I am a **Mechatronics Engineer** specializing in end-to-end industrial plant automation and custom **.NET desktop management software** for flour, feed, food processing facilities, and licensed grain warehouses.
 
-- **OT & Field Automation:** Writing plant control software from scratch (Structured Text & Ladder) on **Siemens S7** and **Schneider Electric Modicon** PLCs, commissioning **WinCC / Citect SCADA** systems, and leading domestic & international on-site commissioning.
-- **IT & Industrial Software:** Designing and deploying **C# / .NET / Avalonia UI / MS SQL Server** desktop platforms that communicate directly with PLCs and industrial scales to deliver production control, dosing, mass-balance analytics, and OEE telemetry beyond standard SCADA capabilities.
+- **PLC/SCADA & Field Automation:** Writing plant control software from scratch (Structured Text & Ladder) on **Siemens S7** and **Schneider Electric Modicon** PLCs, commissioning **WinCC / Citect SCADA** systems, and leading domestic & international on-site commissioning.
+- **Industrial Software Development:** Designing and deploying **C# / .NET / Avalonia UI / MS SQL Server** desktop platforms that communicate directly with PLCs and industrial scales to deliver production control, dosing, mass-balance analytics, and OEE telemetry beyond standard SCADA capabilities.
 - **Standards & Certification:** Certified in **IEC 61499** industrial automation (*Schneider Electric — EcoStruxure Automation Expert*, Nov 2025).
 
 ---
@@ -43,13 +43,13 @@ The following systems were designed, implemented, and field-commissioned from sc
 
 ---
 
-## Reference OT-to-IT Architecture
+## Field-to-Software Reference Architecture
 
 A generalized view of how my custom .NET desktop platforms integrate with field-level automation hardware:
 
 ```mermaid
 flowchart LR
-    subgraph Field["Field & Automation Layer (OT)"]
+    subgraph Field["Field & Automation Layer"]
         PLC["Siemens S7 / Schneider Modicon PLCs"]
         SCADA["WinCC / Citect SCADA & HMI"]
         FIELD_DEV["Field Devices & Process Instrumentation"]
@@ -59,7 +59,7 @@ flowchart LR
         BUS["Profinet · Modbus TCP/RTU · S7 · Ethernet/IP · CANopen · AS-i"]
     end
 
-    subgraph App["Custom .NET Industrial Software Layer (IT)"]
+    subgraph App["Custom .NET Industrial Software Layer"]
         ACQ["Industrial Data Acquisition Service (.NET / C#)"]
         RULE["Rule Engine, Dosing & OEE Analytics"]
         DB["MS SQL Server (Production & Telemetry DB)"]
