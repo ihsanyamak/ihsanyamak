@@ -16,7 +16,7 @@ Ankara, Turkey · 5+ Years Experience (Automation & Industrial Software)
 ---
 
 > [!NOTE]
-> **About My Private Repositories:** Most of my production repositories are private due to industrial customer confidentiality and NDA requirements (**855+ contributions** over the last year are visible in the contribution graph below). Explore my [live portfolio & case studies](https://ihsanyamak.github.io) or review the NDA-safe architectural overview below.
+> **About My Private Repositories:** Most of my production repositories are private due to industrial customer confidentiality and NDA requirements. Explore my [live portfolio & case studies](https://ihsanyamak.github.io) or review the NDA-safe architectural overview below.
 
 ---
 
