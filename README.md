@@ -7,6 +7,7 @@
 
 Ankara, Turkey · 5+ Years Experience (Automation & Industrial Software)
 
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-ihsanyamak-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ihsanyamak)
 [![Kariyer.net CV](https://img.shields.io/badge/Resume-Kariyer.net-7C3AED?style=for-the-badge&logo=readthedocs&logoColor=white)](https://www.kariyer.net/ozgecmis/iy6zu9s4aq)
 [![Email](https://img.shields.io/badge/Email-ihsanyamak%40gmail.com-1E293B?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ihsanyamak@gmail.com)
 
