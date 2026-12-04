@@ -30,6 +30,23 @@ I am a **Mechatronics Engineer** specializing in end-to-end industrial plant aut
 
 ---
 
+## Open-Source Libraries & Toolkits
+
+Reusable, NDA-free **.NET 8** and **Avalonia 11** libraries extracted from real industrial automation and desktop engineering problems — each MIT-licensed with `xUnit` tests and GitHub Actions CI:
+
+| Repository | Stack | Overview | CI |
+|---|---|---|---|
+| **[IndustrialPlc.Toolkit](https://github.com/ihsanyamak/IndustrialPlc.Toolkit)** | `C#` `S7netplus` `NModbus` | Resilient S7 & Modbus connection pools, scan-cycle block coalescing, TIA Portal `.db` offset parser, address conflict checker, and multi-endian (`ABCD/CDAB/BADC/DCBA`) decoder. | [![CI](https://github.com/ihsanyamak/IndustrialPlc.Toolkit/actions/workflows/ci.yml/badge.svg)](https://github.com/ihsanyamak/IndustrialPlc.Toolkit/actions/workflows/ci.yml) |
+| **[Avalonia.LadderLogic](https://github.com/ihsanyamak/Avalonia.LadderLogic)** | `C#` `Avalonia 11` `IEC 61131-3` | Deterministic PLC Ladder Logic AST, scan-cycle execution engine (`NO/NC`, edges, `TON/TOF/TP`, `CTU/CTD`, `CMP`, `Set/Reset`), and live power-flow Avalonia diagram control. | [![CI](https://github.com/ihsanyamak/Avalonia.LadderLogic/actions/workflows/ci.yml/badge.svg)](https://github.com/ihsanyamak/Avalonia.LadderLogic/actions/workflows/ci.yml) |
+| **[Avalonia.OfflineLicensing](https://github.com/ihsanyamak/Avalonia.OfflineLicensing)** | `C#` `RSA-2048` `Avalonia 11` | Hardware-bound (HWID) offline asymmetric RSA-2048 licensing core, drop-in Avalonia activation window, one-line bootstrapper, and KeyGen desktop sample. | [![CI](https://github.com/ihsanyamak/Avalonia.OfflineLicensing/actions/workflows/ci.yml/badge.svg)](https://github.com/ihsanyamak/Avalonia.OfflineLicensing/actions/workflows/ci.yml) |
+| **[SqlServer.RemoteStreamBackup](https://github.com/ihsanyamak/SqlServer.RemoteStreamBackup)** | `C#` `MS SQL Server` | Zero-SMB remote SQL Server `.bak` streaming over TCP 1433 (`OPENROWSET`) with auto-compression, >2 GiB striped backups, and atomic retention pruning. | [![CI](https://github.com/ihsanyamak/SqlServer.RemoteStreamBackup/actions/workflows/ci.yml/badge.svg)](https://github.com/ihsanyamak/SqlServer.RemoteStreamBackup/actions/workflows/ci.yml) |
+| **[DotNet.SoftPid](https://github.com/ihsanyamak/DotNet.SoftPid)** | `C#` `.NET 8` | Zero-dependency Soft-PID controller with setpoint ramping, conditional anti-windup, derivative-on-measurement, `LL/L/H/HH` alarms, and first-order plant simulator. | [![CI](https://github.com/ihsanyamak/DotNet.SoftPid/actions/workflows/ci.yml/badge.svg)](https://github.com/ihsanyamak/DotNet.SoftPid/actions/workflows/ci.yml) |
+| **[DotNet.ProcessSpc](https://github.com/ihsanyamak/DotNet.ProcessSpc)** | `C#` `.NET 8` | Zero-dependency industrial SPC (`Cp`/`Cpk`), batch dosing giveaway & in-flight optimizer, and plant reliability (`MTBF`/`MTTR`/`OEE`/Pareto) analytics engine. | [![CI](https://github.com/ihsanyamak/DotNet.ProcessSpc/actions/workflows/ci.yml/badge.svg)](https://github.com/ihsanyamak/DotNet.ProcessSpc/actions/workflows/ci.yml) |
+| **[DotNet.InterRaterStats](https://github.com/ihsanyamak/DotNet.InterRaterStats)** | `C#` `.NET 8` | Zero-dependency statistical reliability engine: Shrout & Fleiss Two-Way `ICC(2,1/2,k/3,1/3,k)`, ANOVA F-test *p*-values, Krippendorff's Alpha, and Pearson *r*. | [![CI](https://github.com/ihsanyamak/DotNet.InterRaterStats/actions/workflows/ci.yml/badge.svg)](https://github.com/ihsanyamak/DotNet.InterRaterStats/actions/workflows/ci.yml) |
+| **[Avalonia.LiveAvatars](https://github.com/ihsanyamak/Avalonia.LiveAvatars)** | `C#` `Avalonia 11` `REST` | Unified .NET client SDK for HeyGen LiveAvatar, Anam.ai, and Simli streaming avatars paired with a 60 FPS native Avalonia talking avatar control. | [![CI](https://github.com/ihsanyamak/Avalonia.LiveAvatars/actions/workflows/ci.yml/badge.svg)](https://github.com/ihsanyamak/Avalonia.LiveAvatars/actions/workflows/ci.yml) |
+
+---
+
 ## Production Systems Overview (Private / NDA)
 
 The following systems were designed, implemented, and field-commissioned from scratch in live industrial plants:
