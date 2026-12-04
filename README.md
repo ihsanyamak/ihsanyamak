@@ -7,7 +7,6 @@
 
 Ankara, Turkey · 5+ Years Experience (Automation & Industrial Software)
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-ihsanyamak.github.io-0EA5E9?style=for-the-badge&logo=githubpages&logoColor=white)](https://ihsanyamak.github.io)
 [![Kariyer.net CV](https://img.shields.io/badge/Resume-Kariyer.net-7C3AED?style=for-the-badge&logo=readthedocs&logoColor=white)](https://www.kariyer.net/ozgecmis/iy6zu9s4aq)
 [![Email](https://img.shields.io/badge/Email-ihsanyamak%40gmail.com-1E293B?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ihsanyamak@gmail.com)
 
@@ -16,7 +15,7 @@ Ankara, Turkey · 5+ Years Experience (Automation & Industrial Software)
 ---
 
 > [!NOTE]
-> **About My Private Repositories:** Most of my production repositories are private due to industrial customer confidentiality and NDA requirements. Explore my [live portfolio & case studies](https://ihsanyamak.github.io) or review the NDA-safe architectural overview below.
+> **About My Private Repositories:** Most of my production repositories are private due to industrial customer confidentiality and NDA requirements. Explore my open-source libraries below or review the NDA-safe architectural overview of my production systems.
 
 ---
 
@@ -128,9 +127,3 @@ flowchart LR
   Preventive maintenance planning, critical spare parts inventory, and electrical/mechanical fault management.
 - **B.Sc. in Mechatronics Engineering** — *Niğde Ömer Halisdemir University* (`2012 – 2019`)
 - **Certification:** *Industrial Automation Using EcoStruxure Automation Expert (IEC 61499)* — Schneider Electric (`Nov 2025`)
-
----
-
-<div align="center">
-  Explore the full interactive resume, case studies, and printable CV at <a href="https://ihsanyamak.github.io"><strong>ihsanyamak.github.io</strong></a>
-</div>
