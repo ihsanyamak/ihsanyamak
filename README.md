@@ -3,7 +3,7 @@
 # İhsan Yamak
 
 **Automation & Industrial Software Engineer**<br />
-*Bridging PLC/SCADA Field Automation with Modern C# / .NET & Avalonia UI Desktop Systems*
+*PLC/SCADA Plant Automation & C# / .NET / Avalonia UI Desktop Software*
 
 Ankara, Turkey · 5+ Years Experience (Automation & Industrial Software)
 
@@ -22,10 +22,10 @@ Ankara, Turkey · 5+ Years Experience (Automation & Industrial Software)
 
 ## About Me
 
-I am a **Mechatronics Engineer** specializing in end-to-end industrial plant automation and custom **.NET desktop management software** for flour, feed, food processing facilities, and licensed grain warehouses.
+I am a **Mechatronics Engineer** working on industrial plant automation and custom **.NET desktop management software** for flour, feed, food processing facilities, and licensed grain warehouses.
 
 - **PLC/SCADA & Field Automation:** Writing plant control software from scratch (Structured Text & Ladder) on **Siemens S7** and **Schneider Electric Modicon** PLCs, commissioning **WinCC / Citect SCADA** systems, and leading domestic & international on-site commissioning.
-- **Industrial Software Development:** Designing and deploying **C# / .NET / Avalonia UI / MS SQL Server** desktop platforms that communicate directly with PLCs and industrial scales to deliver production control, dosing, mass-balance analytics, and OEE telemetry beyond standard SCADA capabilities.
+- **Industrial Software Development:** Building **C# / .NET / Avalonia UI / MS SQL Server** desktop applications that communicate directly with PLCs and industrial scales for production management, dosing, yield monitoring, and OEE telemetry beyond standard SCADA capabilities.
 - **Standards & Certification:** Certified in **IEC 61499** industrial automation (*Schneider Electric — EcoStruxure Automation Expert*, Nov 2025).
 
 ---
@@ -36,14 +36,14 @@ MIT-licensed **.NET 8** and **Avalonia 11** industrial automation tools and libr
 
 | Repository | Stack | Overview | CI |
 |---|---|---|---|
-| **[SimaticMl.Toolkit](https://github.com/ihsanyamak/SimaticMl.Toolkit)** | `C#` `.NET 8` `TIA Portal` `OpenXML` | Zero-dependency Siemens TIA Portal V17–V20 SDK: generates SimaticML XML (LAD `SW.Blocks.FC` `FlgNet/v5`, PLC Tags, Watch Tables), SCL `.db` Data Blocks, and Excel-free WinCC HMI Tag `.xlsx` (`TIA_Version=1.7`). | [![CI](https://github.com/ihsanyamak/SimaticMl.Toolkit/actions/workflows/ci.yml/badge.svg)](https://github.com/ihsanyamak/SimaticMl.Toolkit/actions/workflows/ci.yml) |
+| **[SimaticMl.Toolkit](https://github.com/ihsanyamak/SimaticMl.Toolkit)** | `C#` `.NET 8` `TIA Portal` `OpenXML` | Standalone Siemens TIA Portal V17–V20 SDK: generates SimaticML XML (LAD `SW.Blocks.FC` `FlgNet/v5`, PLC Tags, Watch Tables), SCL `.db` Data Blocks, and Excel-free WinCC HMI Tag `.xlsx` (`TIA_Version=1.7`). | [![CI](https://github.com/ihsanyamak/SimaticMl.Toolkit/actions/workflows/ci.yml/badge.svg)](https://github.com/ihsanyamak/SimaticMl.Toolkit/actions/workflows/ci.yml) |
 | **[PlcInspector.Avalonia](https://github.com/ihsanyamak/PlcInspector.Avalonia)** | `C#` `Avalonia 11` `NModbus` `S7netplus` | Cross-platform PLC commissioning desktop utility: persistent `Connect/Disconnect` sessions, Modbus TCP `FC01–FC16` read/write, 4-endian (`ABCD/CDAB/BADC/DCBA`) + 16-bit LED decoder, copyable Diagnostic Terminal & TX/RX MBAP monitor, built-in simulator, S7 probe, and TIA `.db` offset/overlap analyzer. | [![CI](https://github.com/ihsanyamak/PlcInspector.Avalonia/actions/workflows/ci.yml/badge.svg)](https://github.com/ihsanyamak/PlcInspector.Avalonia/actions/workflows/ci.yml) |
 | **[IndustrialPlc.Toolkit](https://github.com/ihsanyamak/IndustrialPlc.Toolkit)** | `C#` `S7netplus` `NModbus` | Thread-safe S7 & Modbus connection pools, scan-cycle coalescing, TIA `.db` offset parser (with nested `STRUCT` and UDT warnings), address conflict checker (DB, S7 `I/Q/M`, Modbus coils/registers), and multi-endian decoder. | [![CI](https://github.com/ihsanyamak/IndustrialPlc.Toolkit/actions/workflows/ci.yml/badge.svg)](https://github.com/ihsanyamak/IndustrialPlc.Toolkit/actions/workflows/ci.yml) |
 | **[Avalonia.LadderLogic](https://github.com/ihsanyamak/Avalonia.LadderLogic)** | `C#` `Avalonia 11` `IEC 61131-3` | IEC 61131-3 PLC Ladder Logic AST, scan-cycle execution engine (`NO/NC`, edges, `TON/TOF/TP`, `CTU/CTD`, `CMP`, math, `Set/Reset`), and live power-flow Avalonia diagram viewer. | [![CI](https://github.com/ihsanyamak/Avalonia.LadderLogic/actions/workflows/ci.yml/badge.svg)](https://github.com/ihsanyamak/Avalonia.LadderLogic/actions/workflows/ci.yml) |
 | **[Avalonia.OfflineLicensing](https://github.com/ihsanyamak/Avalonia.OfflineLicensing)** | `C#` `RSA-2048` `Avalonia 11` | 128-bit HWID offline asymmetric RSA-2048 licensing core (Windows/Linux/macOS, clock-rollback guard), Avalonia activation window, bootstrapper, and KeyGen desktop app. | [![CI](https://github.com/ihsanyamak/Avalonia.OfflineLicensing/actions/workflows/ci.yml/badge.svg)](https://github.com/ihsanyamak/Avalonia.OfflineLicensing/actions/workflows/ci.yml) |
-| **[SqlServer.RemoteStreamBackup](https://github.com/ihsanyamak/SqlServer.RemoteStreamBackup)** | `C#` `MS SQL Server` | Zero-SMB remote SQL Server `.bak` streaming over TCP 1433 (`OPENROWSET`) with edition-aware compression, >1.4 GiB striped backups, and atomic retention pruning. | [![CI](https://github.com/ihsanyamak/SqlServer.RemoteStreamBackup/actions/workflows/ci.yml/badge.svg)](https://github.com/ihsanyamak/SqlServer.RemoteStreamBackup/actions/workflows/ci.yml) |
-| **[DotNet.SoftPid](https://github.com/ihsanyamak/DotNet.SoftPid)** | `C#` `.NET 8` | Zero-dependency Soft-PID controller with setpoint ramping, conditional anti-windup, Manual/Auto bumpless transfer, derivative-on-measurement, `LL/L/H/HH` alarms, and first-order plant simulator. | [![CI](https://github.com/ihsanyamak/DotNet.SoftPid/actions/workflows/ci.yml/badge.svg)](https://github.com/ihsanyamak/DotNet.SoftPid/actions/workflows/ci.yml) |
-| **[DotNet.ProcessSpc](https://github.com/ihsanyamak/DotNet.ProcessSpc)** | `C#` `.NET 8` | Zero-dependency industrial SPC (`Cp`/`Cpk`), batch dosing giveaway & in-flight optimizer, and plant reliability (`MTBF`/`MTTR`/`OEE`/Pareto) analytics engine. | [![CI](https://github.com/ihsanyamak/DotNet.ProcessSpc/actions/workflows/ci.yml/badge.svg)](https://github.com/ihsanyamak/DotNet.ProcessSpc/actions/workflows/ci.yml) |
+| **[SqlServer.RemoteStreamBackup](https://github.com/ihsanyamak/SqlServer.RemoteStreamBackup)** | `C#` `MS SQL Server` | Remote SQL Server `.bak` backup over TCP 1433 without SMB shares (`OPENROWSET`) with edition-aware compression, >1.4 GiB striped backups, and atomic retention pruning. | [![CI](https://github.com/ihsanyamak/SqlServer.RemoteStreamBackup/actions/workflows/ci.yml/badge.svg)](https://github.com/ihsanyamak/SqlServer.RemoteStreamBackup/actions/workflows/ci.yml) |
+| **[DotNet.SoftPid](https://github.com/ihsanyamak/DotNet.SoftPid)** | `C#` `.NET 8` | Pure .NET 8 Soft-PID controller with setpoint ramping, conditional anti-windup, Manual/Auto bumpless transfer, derivative-on-measurement, `LL/L/H/HH` alarms, and first-order plant simulator. | [![CI](https://github.com/ihsanyamak/DotNet.SoftPid/actions/workflows/ci.yml/badge.svg)](https://github.com/ihsanyamak/DotNet.SoftPid/actions/workflows/ci.yml) |
+| **[DotNet.ProcessSpc](https://github.com/ihsanyamak/DotNet.ProcessSpc)** | `C#` `.NET 8` | Pure .NET 8 SPC (`Cp`/`Cpk`), batch dosing giveaway & in-flight optimizer, and `MTBF`/`MTTR`/`OEE`/Pareto downtime calculation library. | [![CI](https://github.com/ihsanyamak/DotNet.ProcessSpc/actions/workflows/ci.yml/badge.svg)](https://github.com/ihsanyamak/DotNet.ProcessSpc/actions/workflows/ci.yml) |
 
 ---
 
@@ -53,10 +53,10 @@ The following systems were designed, implemented, and field-commissioned from sc
 
 | System | Core Stack | Key Capabilities |
 |---|---|---|
-| **Multi-Silo & Raw Material Management** | `C#` `.NET` `Avalonia UI` `MS SQL Server` `Siemens S7` | Multi-silo raw material request/approval workflows, quality tracking, inventory management, and PLC/scale-integrated automated transfer control. |
+| **Production Management System** | `C#` `.NET` `Avalonia UI` `MS SQL Server` `Siemens S7` | Raw material request/approval workflows, quality tracking, silo inventory management, and Siemens PLC/scale-integrated automated transfer control. |
 | **Formula & Batch Dosing Control** | `C#` `.NET` `Avalonia UI` `MS SQL Server` | Recipe and premix/additive management, work orders, batch & tolerance control, ton/hour production reporting, and automated labeling modules. |
-| **Real-Time Yield (Mass Balance) Analytics** | `C#` `.NET` `MS SQL Server` `Charting` | Real-time input–output mass balance calculation, trend & efficiency graphing, and scheduled automated email reporting. |
-| **Industrial Telemetry, OEE & Dynamic Alarms** | `C#` `.NET` `Avalonia UI` `Modbus / S7` `MS SQL Server` | Continuous PLC telemetry acquisition, OEE analytics, dynamic rule engine, PID loop monitoring, silo stock & shift tracking, and programmable telemetry reports. |
+| **Yield Monitoring System** | `C#` `.NET` `MS SQL Server` `Charting` | Input–output production yield calculation from scale data, trend & efficiency graphing, and scheduled automated email reporting. |
+| **Industrial Telemetry & Maintenance Platform** | `C#` `.NET` `Avalonia UI` `Modbus / S7` `MS SQL Server` | Continuous PLC telemetry acquisition, OEE tracking, configurable alarm rules, PID loop monitoring, silo stock & shift tracking, and programmable telemetry reports. |
 
 ---
 
@@ -114,7 +114,7 @@ flowchart LR
 | **IEC Languages & Standards** | Structured Text (ST), Ladder Diagram (LD), IEC 61499 (EcoStruxure Automation Expert) |
 | **SCADA & HMI** | Siemens WinCC Professional, Citect SCADA / Plant SCADA, Vijeo Designer |
 | **Protocols & Fieldbus** | Profinet, Modbus TCP/RTU, Ethernet/IP, CANopen, AS-Interface, Remote I/O |
-| **Electrical & Commissioning** | EPLAN Electric P8, MCC Panels, AC/Servo Drives, Field Instrumentation & Weighing Calibration, PID Tuning |
+| **Electrical & Commissioning** | EPLAN Electric P8, MCC Panels, AC/Servo Drives, Weighing & Process Sensor Calibration, PID Tuning |
 
 ---
 
