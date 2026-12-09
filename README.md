@@ -32,10 +32,11 @@ I am a **Mechatronics Engineer** working on industrial plant automation and cust
 
 ## Open-Source Tools & Libraries
 
-MIT-licensed **.NET 8** and **Avalonia 11** industrial automation tools and libraries, each with `xUnit` tests and GitHub Actions CI:
+MIT-licensed **.NET** and **Avalonia UI** industrial automation tools and libraries, each with `xUnit` tests and GitHub Actions CI:
 
 | Repository | Stack | Overview | CI |
 |---|---|---|---|
+| **[ScadaGraphics.Studio](https://github.com/ihsanyamak/ScadaGraphics.Studio)** | `C#` `Avalonia 12` `.NET 8/10` `WinCC` `Citect` | Offline SCADA vector symbol studio & library vault: 42 parametric ISA-101/P&ID generators, Portal V20 `svghmi.xsd` linter/auto-sanitizer, RTPU HSV `.svghmi` simulator, pure-C# MS-EMF & halo-free Citect chroma-key `.bmp` exporter, and headless CLI. | [![CI](https://github.com/ihsanyamak/ScadaGraphics.Studio/actions/workflows/ci.yml/badge.svg)](https://github.com/ihsanyamak/ScadaGraphics.Studio/actions/workflows/ci.yml) |
 | **[SimaticMl.Toolkit](https://github.com/ihsanyamak/SimaticMl.Toolkit)** | `C#` `.NET 8` `TIA Portal` `OpenXML` | Standalone Siemens TIA Portal V17–V20 SDK: generates SimaticML XML (LAD `SW.Blocks.FC` `FlgNet/v5`, PLC Tags, Watch Tables), SCL `.db` Data Blocks, and Excel-free WinCC HMI Tag `.xlsx` (`TIA_Version=1.7`). | [![CI](https://github.com/ihsanyamak/SimaticMl.Toolkit/actions/workflows/ci.yml/badge.svg)](https://github.com/ihsanyamak/SimaticMl.Toolkit/actions/workflows/ci.yml) |
 | **[PlcOpenXml.Toolkit](https://github.com/ihsanyamak/PlcOpenXml.Toolkit)** | `C#` `.NET 8` `PLCopen XML` `Schneider` | Zero-dependency IEC 61131-3 PLCopen XML (`tc6_0200`) & Schneider Unity Pro (`.XLD`/`.XSY`) SDK + CLI: surgical block extraction without `<Application>` shell, semantic revision diffing, CODESYS/Modicon memory overlap auditing, and HMI CSV cross-checking. | [![CI](https://github.com/ihsanyamak/PlcOpenXml.Toolkit/actions/workflows/ci.yml/badge.svg)](https://github.com/ihsanyamak/PlcOpenXml.Toolkit/actions/workflows/ci.yml) |
 | **[PlcInspector.Avalonia](https://github.com/ihsanyamak/PlcInspector.Avalonia)** | `C#` `Avalonia 11` `NModbus` `S7netplus` | Cross-platform Modbus TCP & S7 test/debug desktop tool: `FC01–FC16` read/write, 4-endian (`ABCD/CDAB/BADC/DCBA`) and bit view, TX/RX MBAP hex log, built-in simulator, S7 tag reader, and TIA `.db` offset/overlap analyzer. | [![CI](https://github.com/ihsanyamak/PlcInspector.Avalonia/actions/workflows/ci.yml/badge.svg)](https://github.com/ihsanyamak/PlcInspector.Avalonia/actions/workflows/ci.yml) |
